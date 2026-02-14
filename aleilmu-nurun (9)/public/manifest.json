@@ -1,0 +1,19 @@
+
+{
+  "name": "العلم نور من الهي",
+  "short_name": "العلم نور",
+  "description": "مستند اسلامی تحقیق، تفسیری مآخذ اور فقہی رہنمائی",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#064e3b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1004/1004733.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
